@@ -1,0 +1,8 @@
+{
+  "_todo": "Hindi scaffold: only core navigation strings are translated. Missing keys fall back to English. Needs professional translation before release.",
+  "tabs": { "home": "होम", "subscriptions": "सब्सक्रिप्शन", "insights": "इनसाइट्स", "settings": "सेटिंग्स", "add": "सब्सक्रिप्शन जोड़ें" },
+  "common": { "save": "सेव करें", "cancel": "रद्द करें", "delete": "हटाएं", "edit": "बदलें", "done": "हो गया", "add": "जोड़ें", "close": "बंद करें", "today": "आज", "tomorrow": "कल" },
+  "cycle": { "weekly": "साप्ताहिक", "monthly": "मासिक", "quarterly": "त्रैमासिक", "yearly": "वार्षिक", "custom": "कस्टम" },
+  "status": { "active": "सक्रिय", "trial": "ट्रायल", "paused": "रुका हुआ", "cancelled": "रद्द" },
+  "home": { "thisMonth": "इस महीने", "nextRenewal": "अगला रिन्यूअल" }
+}
